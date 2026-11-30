@@ -1,0 +1,166 @@
+CNTR_CODE,NUTS_ID,NUTS_NAME
+AL,AL01,Veri
+AL,AL02,Qender
+AL,AL03,Jug
+BE,BE21,Prov. Antwerpen
+BE,BE23,Prov. Oost-Vlaanderen
+BE,BE25,Prov. West-Vlaanderen
+BG,BG33,Североизточен
+BG,BG34,Югоизточен
+CY,CY00,Κύπρος
+DE,DE50,Bremen
+DE,DE60,Hamburg
+DE,DE80,Mecklenburg-Vorpommern
+DE,DE93,Lüneburg
+DE,DE94,Weser-Ems
+DE,DEF0,Schleswig-Holstein
+DK,DK01,Hovedstaden
+DK,DK02,Sjælland
+DK,DK03,Syddanmark
+DK,DK04,Midtjylland
+DK,DK05,Nordjylland
+EE,EE00,Eesti
+EL,EL30,Aττική
+EL,EL41,Βόρειο Αιγαίο
+EL,EL42,Νότιο Αιγαίο
+EL,EL43,Κρήτη
+EL,EL51,"Aνατολική Μακεδονία, Θράκη"
+EL,EL52,Κεντρική Μακεδονία
+EL,EL54,Ήπειρος
+EL,EL61,Θεσσαλία
+EL,EL62,Ιόνια Νησιά
+EL,EL63,Δυτική Ελλάδα
+EL,EL64,Στερεά Ελλάδα
+EL,EL65,Πελοπόννησος
+ES,ES11,Galicia
+ES,ES12,Principado de Asturias
+ES,ES13,Cantabria
+ES,ES21,País Vasco
+ES,ES51,Cataluña
+ES,ES52,Comunidad Valenciana
+ES,ES53,Illes Balears
+ES,ES61,Andalucía
+ES,ES62,Región de Murcia
+ES,ES63,Ciudad Autónoma de Ceuta
+ES,ES64,Ciudad Autónoma de Melilla
+ES,ES70,Canarias
+FI,FI19,Länsi-Suomi
+FI,FI1B,Helsinki-Uusimaa
+FI,FI1C,Etelä-Suomi
+FI,FI1D,Pohjois- ja Itä-Suomi
+FI,FI20,Åland
+FR,FRD1,Basse-Normandie
+FR,FRD2,Haute-Normandie
+FR,FRE1,Nord-Pas de Calais
+FR,FRE2,Picardie
+FR,FRG0,Pays de la Loire
+FR,FRH0,Bretagne
+FR,FRI1,Aquitaine
+FR,FRI3,Poitou-Charentes
+FR,FRJ1,Languedoc-Roussillon
+FR,FRL0,Provence-Alpes-Côte d’Azur
+FR,FRM0,Corse
+FR,FRY1,Guadeloupe
+FR,FRY2,Martinique
+FR,FRY3,Guyane
+FR,FRY4,La Réunion
+FR,FRY5,Mayotte
+HR,HR03,Jadranska Hrvatska
+IE,IE04,Northern and Western
+IE,IE05,Southern
+IE,IE06,Eastern and Midland
+IS,IS00,Ísland
+IT,ITC3,Liguria
+IT,ITF1,Abruzzo
+IT,ITF2,Molise
+IT,ITF3,Campania
+IT,ITF4,Puglia
+IT,ITF5,Basilicata
+IT,ITF6,Calabria
+IT,ITG1,Sicilia
+IT,ITG2,Sardegna
+IT,ITH3,Veneto
+IT,ITH4,Friuli-Venezia Giulia
+IT,ITH5,Emilia-Romagna
+IT,ITI1,Toscana
+IT,ITI3,Marche
+IT,ITI4,Lazio
+LT,LT02,Vidurio ir vakarų Lietuvos regionas
+LV,LV00,Latvija
+ME,ME00,Црна Гора
+MT,MT00,Malta
+NL,NL11,Groningen
+NL,NL12,Friesland (NL)
+NL,NL32,Noord-Holland
+NL,NL33,Zuid-Holland
+NL,NL34,Zeeland
+NO,NO01,Oslo og Akershus
+NO,NO03,Sør-Østlandet
+NO,NO04,Agder og Rogaland
+NO,NO05,Vestlandet
+NO,NO06,Trøndelag
+NO,NO07,Nord-Norge
+PL,PL42,Zachodniopomorskie
+PL,PL62,Warmińsko-mazurskie
+PL,PL63,Pomorskie
+PT,PT11,Norte
+PT,PT15,Algarve
+PT,PT16,Centro (PT)
+PT,PT17,Área Metropolitana de Lisboa
+PT,PT18,Alentejo
+PT,PT20,Região Autónoma dos Açores
+PT,PT30,Região Autónoma da Madeira
+RO,RO22,Sud-Est
+SE,SE11,Stockholm
+SE,SE12,Östra Mellansverige
+SE,SE21,Småland med öarna
+SE,SE22,Sydsverige
+SE,SE23,Västsverige
+SE,SE31,Norra Mellansverige
+SE,SE32,Mellersta Norrland
+SE,SE33,Övre Norrland
+SI,SI04,Zahodna Slovenija
+TR,TR10,Istanbul
+TR,TR21,"Tekirdag, Edirne, Kirklareli"
+TR,TR22,"Balikesir, Çanakkale"
+TR,TR31,Izmir
+TR,TR32,"Aydin, Denizli, Mugla"
+TR,TR41,"Bursa, Eskisehir, Bilecik"
+TR,TR42,"Kocaeli, Sakarya, Düzce, Bolu, Yalova"
+TR,TR61,"Antalya, Isparta, Burdur"
+TR,TR62,"Adana, Mersin"
+TR,TR63,"Hatay, Kahramanmaras, Osmaniye"
+TR,TR81,"Zonguldak, Karabük, Bartin"
+TR,TR82,"Kastamonu, Çankiri, Sinop"
+TR,TR83,"Samsun, Tokat, Çorum, Amasya"
+TR,TR90,Trabzon
+UK,UKC1,Tees Valley and Durham
+UK,UKC2,Northumberland and Tyne and Wear
+UK,UKD1,Cumbria
+UK,UKD4,Lancashire
+UK,UKD6,Cheshire
+UK,UKD7,Merseyside
+UK,UKE1,East Yorkshire and Northern Lincolnshire
+UK,UKE2,North Yorkshire
+UK,UKF3,Lincolnshire
+UK,UKH1,East Anglia
+UK,UKH3,Essex
+UK,UKI3,Inner London - West
+UK,UKI4,Inner London - East
+UK,UKI5,Outer London - East and North East
+UK,UKI7,Outer London - West and North West
+UK,UKJ2,"Surrey, East and West Sussex"
+UK,UKJ3,Hampshire and Isle of Wight
+UK,UKJ4,Kent
+UK,UKK1,"Gloucestershire, Wiltshire and Bristol/Bath area"
+UK,UKK2,Dorset and Somerset
+UK,UKK3,Cornwall and Isles of Scilly
+UK,UKK4,Devon
+UK,UKL1,West Wales and The Valleys
+UK,UKL2,East Wales
+UK,UKM5,North Eastern Scotland
+UK,UKM6,Highlands and Islands
+UK,UKM7,Eastern Scotland
+UK,UKM8,West Central Scotland
+UK,UKM9,Southern Scotland
+UK,UKN0,Northern Ireland
